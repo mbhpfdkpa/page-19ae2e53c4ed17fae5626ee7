@@ -1,0 +1,74 @@
+{
+  "version": 2,
+  "template_version": "3a528c553883e59d7cfa",
+  "page_size": 20,
+  "site_id": "bc4dbc0af6c13147b34938a1",
+  "owner": "mbhpfdkpa",
+  "repo": "page-19ae2e53c4ed17fae5626ee7",
+  "title": "readyspeedagent",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "19ae2e53c4ed17fae5626ee7",
+      "a": "readyspeedagent",
+      "b": "",
+      "entity": "readyspeedagent",
+      "brand": "readyspeedagent",
+      "separator": "",
+      "path": "index.html",
+      "hash": "7aad2bf79146c89370d434b71dcae558d6309723bfa887313c97e6a5f432f246",
+      "content": {
+        "keyword1": "readyspeedagent",
+        "keyword2": "",
+        "primary_entity": "readyspeedagent",
+        "plans": [],
+        "clients": [],
+        "_offline": false,
+        "content": {
+          "AI_HERO_INTRO": "readyspeedagent 想用朋友的方式陪你上网：清楚的套餐、明白的步骤、不绕弯的回答。看看哪一档适合你，三分钟就能开始。",
+          "AI_DESCRIPTION": "readyspeedagent 想用朋友的方式陪你上网：清楚的套餐、明白的步骤、不绕弯的回答。看看哪一档适合你，三分钟就能开始。"
+        },
+        "_brand_page": {
+          "version": 3,
+          "body": "<style>\n  :root{--bg:#eef0f3;--panel:#f7f8fa;--ink:#1c1d22;--muted:#5c5f6b;--line:#1c1d22;--violet:#7c3aed;--violet-soft:#ede9fe;--white:#ffffff}\n  *{box-sizing:border-box;margin:0;padding:0}\n  html{}\n  body{background:var(--bg);color:var(--ink);font-family:\"PingFang SC\",\"Microsoft YaHei\",\"Helvetica Neue\",Arial,sans-serif;line-height:1.75;font-size:16px}\n  a{color:var(--violet);text-decoration:none}\n  a:hover{text-decoration:underline}\n\n  /* 左侧竖排目录 */\n  .sidenav{position:fixed;left:0;top:0;bottom:0;width:88px;border-right:3px solid var(--line);background:var(--panel);display:flex;flex-direction:column;align-items:center;padding:24px 0;z-index:10}\n  .sidenav .dot{width:14px;height:14px;background:var(--violet);border:3px solid var(--line);margin-bottom:28px}\n  .sidenav nav{writing-mode:vertical-rl;display:flex;gap:26px;align-items:center;letter-spacing:.35em;font-size:14px}\n  .sidenav nav a{color:var(--ink);font-weight:600}\n  .sidenav nav a:hover{color:var(--violet);text-decoration:none}\n  .sidenav .tag{margin-top:auto;writing-mode:vertical-rl;font-size:11px;color:var(--muted);letter-spacing:.2em}\n\n  main{margin-left:88px}\n  section{padding:72px 6vw;border-bottom:3px solid var(--line)}\n  section:last-child{border-bottom:none}\n\n  /* 首屏：纵向时间线引入 */\n  .hero{min-height:100vh;display:grid;grid-template-columns:1.1fr .9fr;gap:6vw;align-items:start;background:var(--bg)}\n  .hero h1{font-size:clamp(40px,6vw,84px);line-height:1.05;letter-spacing:-.02em;margin:12px 0 20px}\n  .hero h1 span{color:var(--violet)}\n  .hero .kicker{display:inline-block;border:3px solid var(--line);background:var(--white);padding:4px 14px;font-size:13px;font-weight:700;letter-spacing:.15em}\n  .hero p.lead{font-size:18px;color:var(--muted);max-width:34em}\n  .hero .cta{margin-top:32px;display:inline-block;border:3px solid var(--line);background:var(--violet);color:var(--white);padding:14px 30px;font-weight:700;box-shadow:6px 6px 0 var(--line)}\n  .hero .cta:hover{transform:translate(2px,2px);box-shadow:4px 4px 0 var(--line);text-decoration:none}\n\n  .timeline{border-left:4px solid var(--line);padding-left:28px;margin-top:8px}\n  .timeline .t-item{position:relative;margin-bottom:38px}\n  .timeline .t-item::before{content:\"\";position:absolute;left:-40px;top:8px;width:18px;height:18px;background:var(--violet);border:3px solid var(--line)}\n  .timeline .t-item h3{font-size:17px;margin-bottom:4px}\n  .timeline .t-item p{font-size:14px;color:var(--muted)}\n\n  h2{font-size:clamp(26px,3.4vw,42px);letter-spacing:-.01em;margin-bottom:8px}\n  h2::after{content:\"\";display:block;width:64px;height:6px;background:var(--violet);margin-top:12px}\n  .sec-note{color:var(--muted);max-width:40em;margin-bottom:40px}\n\n  /* 粗描边直角卡片 */\n  .card{border:3px solid var(--line);background:var(--white);padding:28px;box-shadow:8px 8px 0 var(--violet-soft)}\n\n  /* 使用说明 */\n  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}\n  .steps .card b.num{display:block;font-size:40px;color:var(--violet);line-height:1;margin-bottom:12px;font-weight:800}\n  .steps h3{font-size:18px;margin-bottom:8px}\n  .steps p{font-size:14px;color:var(--muted)}\n\n  /* 套餐：单列大卡依次堆叠 */\n  .plans{display:flex;flex-direction:column;gap:36px;max-width:860px}\n  .plan{border:3px solid var(--line);background:var(--white);padding:36px;position:relative;box-shadow:10px 10px 0 var(--violet-soft)}\n  .plan.featured{background:var(--violet);color:var(--white);box-shadow:10px 10px 0 var(--line)}\n  .plan .badge{position:absolute;top:-16px;right:24px;border:3px solid var(--line);background:var(--white);color:var(--ink);padding:2px 14px;font-size:13px;font-weight:700}\n  .plan h3{font-size:26px;margin-bottom:6px}\n  .plan .price{font-size:34px;font-weight:800;margin:10px 0 2px}\n  .plan .annual{font-size:14px;opacity:.85;margin-bottom:20px}\n  .plan ul{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}\n  .plan li{font-size:15px;padding-left:22px;position:relative}\n  .plan li::before{content:\"\";position:absolute;left:0;top:9px;width:10px;height:10px;background:var(--violet);border:2px solid var(--line)}\n  .plan.featured li::before{background:var(--white)}\n\n  /* 客户端 */\n  .clients{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}\n  .clients .card h3{font-size:18px;margin-bottom:6px}\n  .clients .card p{font-size:14px;color:var(--muted)}\n  .clients .card .soon{display:inline-block;margin-top:14px;font-size:12px;border:2px solid var(--line);padding:2px 10px;font-weight:700;color:var(--violet)}\n\n  /* FAQ：details 折叠 */\n  .faq{max-width:860px}\n  details{border:3px solid var(--line);background:var(--white);margin-bottom:18px}\n  summary{cursor:pointer;padding:18px 24px;font-weight:700;font-size:17px;list-style:none;position:relative}\n  summary::-webkit-details-marker{display:none}\n  summary::after{content:\"+\";position:absolute;right:24px;top:14px;font-size:24px;color:var(--violet);font-weight:800}\n  details[open] summary::after{content:\"−\"}\n  details .answer{padding:0 24px 22px;color:var(--muted);font-size:15px}\n\n  footer{margin-left:88px;padding:36px 6vw;font-size:13px;color:var(--muted);border-top:3px solid var(--line)}\n\n  @media (max-width:900px){\n    .sidenav{width:100%;height:56px;bottom:auto;flex-direction:row;justify-content:center;border-right:none;border-bottom:3px solid var(--line);padding:0 12px}\n    .sidenav .dot{display:none}\n    .sidenav nav{writing-mode:horizontal-tb;letter-spacing:.05em;gap:18px;font-size:12px}\n    .sidenav .tag{display:none}\n    main,footer{margin-left:0}\n    main{padding-top:56px}\n    .hero{grid-template-columns:1fr;min-height:auto}\n    .steps{grid-template-columns:1fr}\n    .clients{grid-template-columns:1fr}\n    .plan ul{grid-template-columns:1fr}\n  }\n</style><aside class=\"sidenav\">\n  <div class=\"dot\"></div>\n  <nav>\n    <a href=\"#hero\">首页</a>\n    <a href=\"#guide\">上手</a>\n    <a href=\"#plans\">套餐</a>\n    <a href=\"#clients\">客户端</a>\n    <a href=\"#faq\">问答</a>\n  </nav>\n  <span class=\"tag\">readyspeedagent</span>\n</aside>\n\n<main>\n\n  <section class=\"hero\" id=\"hero\">\n    <div>\n      <span class=\"kicker\">朋友式的网络加速</span>\n      <h1>readyspeed<span>agent</span></h1>\n      <p class=\"lead\">嘿，欢迎来坐坐。readyspeedagent 不想跟你讲一堆听不懂的术语，我们只想把“上网更顺一点”这件事，做得清清楚楚、明明白白。挑一档合适的套餐，跟着步骤走，剩下的交给我们。</p>\n      <a class=\"cta\" href=\"#plans\">先看看套餐 →</a>\n    </div>\n    <div class=\"timeline\">\n      <div class=\"t-item\">\n        <h3>第一步 · 认识一下</h3>\n        <p>花一分钟读读这个页面，知道我们是谁、能帮你做什么。</p>\n      </div>\n      <div class=\"t-item\">\n        <h3>第二步 · 挑一档套餐</h3>\n        <p>基础、旗舰、团队三档，按你的设备和流量习惯选，不劝你买贵的。</p>\n      </div>\n      <div class=\"t-item\">\n        <h3>第三步 · 装上客户端</h3>\n        <p>按你常用的设备挑一个客户端，登录订阅，点一下就连上。</p>\n      </div>\n      <div class=\"t-item\">\n        <h3>第四步 · 有问题来问</h3>\n        <p>下面整理了大家最常问的几件事，看完还迷糊，随时来聊。</p>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"guide\">\n    <h2>三分钟上手说明</h2>\n    <p class=\"sec-note\">不用折腾，也不用懂技术。跟着这三步走，第一次用也能顺顺利利。</p>\n    <div class=\"steps\">\n      <div class=\"card\">\n        <b class=\"num\">01</b>\n        <h3>注册并选择套餐</h3>\n        <p>用邮箱注册一个账号，在基础版、旗舰版、团队版里挑一个适合你的。按月付灵活，按年付更划算，随时可以在后台调整。</p>\n      </div>\n      <div class=\"card\">\n        <b class=\"num\">02</b>\n        <h3>导入你的订阅</h3>\n        <p>登录后复制专属订阅链接，粘贴到客户端里。节点列表会自动同步，不用手动一个个填。</p>\n      </div>\n      <div class=\"card\">\n        <b class=\"num\">03</b>\n        <h3>选择节点开始使用</h3>\n        <p>在客户端里挑一个顺眼的节点，点连接。看视频、打游戏、查资料，日常怎么用就怎么用。</p>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"plans\">\n    <h2>套餐，一页看明白</h2>\n    <p class=\"sec-note\">三档套餐从上往下排，需求从小到大。中间那档是大多数朋友的选择，但你按自己的节奏来就好。</p>\n    <div class=\"plans\">\n\n      <article class=\"plan\">\n        <h3>基础版</h3>\n        <p class=\"price\">¥15/月</p>\n        <p class=\"annual\">按年付仅需 ¥150/年</p>\n        <ul>\n          <li>每月 100GB 极速流量</li>\n          <li>支持 3 台设备同时在线</li>\n          <li>解锁基础流媒体</li>\n          <li>普通线路节点池</li>\n        </ul>\n      </article>\n\n      <article class=\"plan featured\">\n        <span class=\"badge\">最多朋友选这档</span>\n        <h3>旗舰版</h3>\n        <p class=\"price\">¥35/月</p>\n        <p class=\"annual\">按年付仅需 ¥350/年</p>\n        <ul>\n          <li>每月 300GB 极速流量</li>\n          <li>支持 5 台设备同时在线</li>\n          <li>全节点原生流媒体解锁</li>\n          <li>IPLC 专线游戏加速优化</li>\n          <li>7x24 优先工单支持</li>\n        </ul>\n      </article>\n\n      <article class=\"plan\">\n        <h3>团队版</h3>\n        <p class=\"price\">¥85/月</p>\n        <p class=\"annual\">按年付仅需 ¥850/年</p>\n        <ul>\n          <li>每月 1000GB 极速流量</li>\n          <li>支持 20 台设备同时在线</li>\n          <li>VIP 专属高带宽节点</li>\n          <li>支持企业定制路由</li>\n          <li>专属客户经理服务</li>\n        </ul>\n      </article>\n\n    </div>\n  </section>\n\n  <section id=\"clients\">\n    <h2>客户端怎么选</h2>\n    <p class=\"sec-note\">你用什么设备，就装对应的客户端。登录同一个账号，订阅在各端通用。</p>\n    <div class=\"clients\">\n      <div class=\"card\">\n        <h3>Windows / macOS</h3>\n        <p>桌面端适合办公和追剧。安装后导入订阅链接即可使用，具体下载方式会在你注册后的后台里给出。</p>\n        <span class=\"soon\">注册后获取</span>\n      </div>\n      <div class=\"card\">\n        <h3>iOS</h3>\n        <p>苹果手机上通过支持订阅的客户端使用，后台会提供对应的配置指引，跟着截图一步步来就行。</p>\n        <span class=\"soon\">注册后获取</span>\n      </div>\n      <div class=\"card\">\n        <h3>Android</h3>\n        <p>安卓端安装客户端后粘贴订阅链接，节点自动同步，点一下就能连。</p>\n        <span class=\"soon\">注册后获取</span>\n      </div>\n      <div class=\"card\">\n        <h3>路由器 / 其他设备</h3>\n        <p>想全家设备一起用，可以在路由器上配置。团队版用户如需协助，可以联系专属客户经理。</p>\n        <span class=\"soon\">注册后获取</span>\n      </div>\n    </div>\n  </section>\n\n  <section id=\"faq\">\n    <h2>常见问题</h2>\n    <p class=\"sec-note\">大家最常问的几件事都在这儿了。点开看看，说不定你的疑问已经有人替你问过。</p>\n    <div class=\"faq\">\n\n      <details>\n        <summary>我是完全的新手，会不会很难上手？</summary>\n        <div class=\"answer\">不会的。整个流程就是注册、选套餐、复制订阅链接、粘贴到客户端这四步。后台里有图文指引，跟着点就行。真卡住了，旗舰版和团队版还可以提交工单找人帮忙。</div>\n      </details>\n\n      <details>\n        <summary>三档套餐我到底该选哪一个？</summary>\n        <div class=\"answer\">看你用多少设备、跑多少流量。自己一两个人日常刷刷视频，基础版够了；设备多、想打游戏或看全平台流媒体，选旗舰版；工作室或小团队一起用，直接上团队版。选错了也没关系，后台可以调整。</div>\n      </details>\n\n      <details>\n        <summary>按月付和按年付有什么区别？</summary>\n        <div class=\"answer\">服务内容完全一样，只是付钱方式不同。按年付相当于省两个月左右的费用，比如基础版按月是 ¥15，按年只要 ¥150。想先试试水，建议先按月付，用顺手了再转年付。</div>\n      </details>\n\n      <details>\n        <summary>流量用完了怎么办？</summary>\n        <div class=\"answer\">套餐流量按自然月重置。如果月中就用完了，可以在后台升级到更高一档的套餐，当月立即生效，不用干等到下个月。</div>\n      </details>\n\n      <details>\n        <summary>一个账号能给几台设备用？</summary>\n        <div class=\"answer\">基础版支持 3 台设备同时在线，旗舰版 5 台，团队版 20 台。注意是“同时在线”的数量，你名下登录的设备可以更多，只是同时连接的数量有限制。</div>\n      </details>\n\n      <details>\n        <summary>遇到问题怎么联系你们？</summary>\n        <div class=\"answer\">登录后台提交工单是最快的方式。旗舰版享有 7x24 优先工单支持，团队版还有专属客户经理，可以直接对接沟通。</div>\n      </details>\n\n    </div>\n  </section>\n\n</main>\n\n<footer>\n  <p>readyspeedagent · 把上网这件事，做得简单一点。页面内容以注册后后台展示为准。</p>\n</footer>",
+          "hash": "2198033fd1c1bee161eb0c69252e3dd97aca0c5ab33902e524093f856b446ccc",
+          "seo": {
+            "title": "readyspeedagent｜朋友式的网络加速服务",
+            "keywords": "readyspeedagent, 网络加速, 流媒体解锁, 游戏加速, 订阅套餐",
+            "description": "readyspeedagent 想用朋友的方式陪你上网：清楚的套餐、明白的步骤、不绕弯的回答。看看哪一档适合你，三分钟就能开始。"
+          },
+          "provider": "grok",
+          "model": "kimi-k3",
+          "design": {
+            "no": "4573",
+            "hero": "6 纵向时间线引入",
+            "palette": "4 浅灰配电光紫",
+            "nav": "2 左侧竖排目录",
+            "card": "2 粗描边直角",
+            "plans_view": "4 单列大卡依次堆叠",
+            "faq_view": "4 details 折叠",
+            "tone": "2 亲切的朋友式口吻",
+            "order": "首屏优先，其余区块由 AI 根据已选构图和信息关系安排"
+          }
+        }
+      }
+    }
+  ],
+  "domain": {
+    "apex": "wqljwl.cn",
+    "host": "p-d6b80feec6.wqljwl.cn",
+    "kind": "subdomain",
+    "candidate_roots_ref": "subdomain_roots:91e741dce7c147d9ce91af6f84daa678dae755807d903b04925261e0a3a8d804",
+    "prefix_mode": "auto"
+  },
+  "friendlinks": [],
+  "file_hashes": {
+    "index.html": "77fce82c8ed4843e21da12a728e6b304de5762c20eb351d9cf002be971ecec5b",
+    "sitemap.xml": "9f1607577465f41c5a76a7525175497ef699a879f8fdf4c151d986190557df07",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "4300d71ceb8791a369bf73de2bdaaf1f7eb3d0ae103dfc5eef644e2767a2f704",
+    "robots.txt": "30bc528a588b53adc5fbffc05eb190ecf9d350f5d3328d8619945132f510006c",
+    "4f1e8a594b33d2f9b02c108472e169b9.txt": "d5056576f92a2c638270488bf28bdbfbc022684086897eb2d3c81f78a2829cd3"
+  },
+  "revision": "f67093d31a5a21e3ef3858e46c01338340f0586303ee23a6481a17dbcc119007"
+}
